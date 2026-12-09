@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hydro-Alert 2.0</title>
+  <link rel="icon" href="assets/logo-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Left menu (filled in by script.js after login) -->
+  <aside id="side"></aside>
+  <div id="scrim"></div>
+
+  <div id="content">
+    <!-- Top bar: only visible on phones -->
+    <div id="top"><button id="mb" aria-label="Open menu" title="Open menu">☰ Menu</button><b>Hydro-Alert</b></div>
+
+    <!-- Every page appears here -->
+    <main id="app"></main>
+
+    <footer id="foot">
+      Hydro-Alert 2.0 · Flood and class-suspension alerts for Mamburao, Occidental Mindoro · Weather data: Open-Meteo.<br>
+      In an emergency call 911 or your barangay officials.
+    </footer>
+  </div>
+
+  <!-- Pop-up window, toast messages and the full-screen alert -->
+  <div id="modal" style="display:none"></div>
+  <div id="toasts" aria-live="polite"></div>
+  <div id="ov"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
